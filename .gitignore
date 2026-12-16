@@ -1,0 +1,5 @@
+target/
+.cargo/
+installer/
+__pycache__/
+*.sc

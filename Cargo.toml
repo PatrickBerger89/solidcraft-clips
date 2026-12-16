@@ -1,0 +1,25 @@
+# Clips / Clips : un plugin SolidCraft.
+# Le code commun (formulaires, esquisses, composants) vient d'omicore (licence MIT, LICENSE-omicore),
+# figé à un commit précis.
+[workspace]
+members = ["plugins/clips"]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+omicore = { git = "https://github.com/omigamedev/omicore", rev = "47ffbf6" }
+serde_json = { version = "1", features = ["preserve_order"] }
+wit-bindgen = "0.63"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[profile.test]
+opt-level = 2

@@ -1,0 +1,24 @@
+[package]
+name = "clips"
+version = "1.0.1"
+edition.workspace = true
+license.workspace = true
+description = "Clips / Clips, un plugin SolidCraft : clips à imprimer pour tubes, planches et câbles"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[[example]]
+name = "clips-manifest"
+path = "examples/manifest.rs"
+
+[dependencies]
+omicore.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wit-bindgen.workspace = true
+
+[dev-dependencies]
+omicore = { workspace = true, features = ["fake"] }

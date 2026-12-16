@@ -1,0 +1,11 @@
+{
+  "entry": "clip",
+  "description": "cables-colle",
+  "params": {
+    "kind": "cables",
+    "cable_d": 4,
+    "cables": 6,
+    "mount": "glue"
+  },
+  "expect": {}
+}

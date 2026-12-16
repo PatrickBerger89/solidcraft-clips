@@ -1,0 +1,10 @@
+{
+  "entry": "clip",
+  "description": "tube-seul",
+  "params": {
+    "tube_d": 12,
+    "mount": "none",
+    "wall": 2
+  },
+  "expect": {}
+}

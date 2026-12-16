@@ -1,0 +1,8 @@
+{
+  "entry": "clip",
+  "description": "cables",
+  "params": {
+    "kind": "cables"
+  },
+  "expect": {}
+}

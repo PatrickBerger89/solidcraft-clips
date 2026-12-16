@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "clips",
+  "name": "Clips / Clips",
+  "kind": "plugin",
+  "version": "1.0.1",
+  "licence": "MIT",
+  "min_app_version": "0.51.0",
+  "summary": "One-piece clips for a tube, the edge of a board or cables, with screw tabs, a glue pad or nothing.",
+  "description": "README.md",
+  "category": "organizers",
+  "tags": [
+    "clip",
+    "tube-clip",
+    "cable-clip",
+    "holder",
+    "snap-fit",
+    "3d-printing",
+    "parametric"
+  ],
+  "permissions": [
+    "commands:browser",
+    "commands:component",
+    "commands:document",
+    "commands:occurrence",
+    "commands:plugin",
+    "commands:solid",
+    "commands:timeline"
+  ],
+  "files": [
+    {
+      "asset": "clips-1.0.1.zip",
+      "role": "package"
+    },
+    {
+      "path": "images/couverture.png",
+      "role": "image"
+    }
+  ]
+}

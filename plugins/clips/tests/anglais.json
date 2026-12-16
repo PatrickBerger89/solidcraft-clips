@@ -1,0 +1,10 @@
+{
+  "entry": "clip",
+  "description": "anglais",
+  "params": {
+    "lang": "en",
+    "tube_d_en": 32,
+    "mount_en": "glue"
+  },
+  "expect": {}
+}

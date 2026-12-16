@@ -1,0 +1,11 @@
+{
+  "entry": "clip",
+  "description": "planche-colle",
+  "params": {
+    "kind": "board",
+    "board_t": 5,
+    "depth": 10,
+    "mount": "glue"
+  },
+  "expect": {}
+}

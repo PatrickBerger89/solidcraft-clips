@@ -1,0 +1,8 @@
+{
+  "entry": "clip",
+  "description": "planche",
+  "params": {
+    "kind": "board"
+  },
+  "expect": {}
+}
