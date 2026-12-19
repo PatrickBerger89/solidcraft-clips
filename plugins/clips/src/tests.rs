@@ -58,6 +58,8 @@ fn manifeste() {
     assert_eq!(sorted, OWN.to_vec());
     let json: Value = serde_json::from_str(&plugin_json()).unwrap();
     assert_eq!(json["updates"], serde_json::json!({"github": "PatrickBerger89/solidcraft-clips"}));
+    assert!(json["runtime"].get("ribbon_groups").is_none(), "un bouton simple, sans menu");
+    assert!(json["runtime"]["entries"][0]["input_schema"]["x-solidcraft-icon"].as_str().unwrap().starts_with("icons/"));
     assert!(json["capabilities"].as_array().unwrap().contains(&json!("user-storage@0.1")));
     let names: Vec<&str> = json["runtime"]["entries"].as_array().unwrap().iter().map(|e| e["name"].as_str().unwrap()).collect();
     assert_eq!(names, ["clip"]);

@@ -67,6 +67,11 @@ pub fn plugin_json() -> String {
         if let Some(caps) = map.get_mut("capabilities").and_then(Value::as_array_mut) {
             caps.push(Value::from("user-storage@0.1"));
         }
+        // Sans groupe dans le ruban : un groupe d'une seule entrée s'ouvre en menu (deux clics au
+        // lieu d'un) ; sans groupe, l'entrée est un bouton simple, avec son icône.
+        if let Some(runtime) = map.get_mut("runtime").and_then(Value::as_object_mut) {
+            runtime.shift_remove("ribbon_groups");
+        }
     }
     serde_json::to_string_pretty(&json).expect("manifeste JSON") + "
 "
