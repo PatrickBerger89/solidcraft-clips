@@ -3,7 +3,7 @@
   "id": "clips",
   "name": "Clips / Clips",
   "kind": "plugin",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "licence": "MIT",
   "min_app_version": "0.51.0",
   "summary": "One-piece clips for a tube, the edge of a board or cables, with screw tabs, a glue pad or nothing.",
@@ -29,7 +29,7 @@
   ],
   "files": [
     {
-      "asset": "clips-1.0.1.zip",
+      "asset": "clips-1.0.2.zip",
       "role": "package"
     },
     {

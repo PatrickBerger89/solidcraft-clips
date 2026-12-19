@@ -1,6 +1,6 @@
 [package]
 name = "clips"
-version = "1.0.1"
+version = "1.0.2"
 edition.workspace = true
 license.workspace = true
 description = "Clips / Clips, un plugin SolidCraft : clips à imprimer pour tubes, planches et câbles"
